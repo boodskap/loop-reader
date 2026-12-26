@@ -2,8 +2,8 @@
 
 A small solar box that you can print and build yourself. It reads **any industrial sender with a 4-20 mA output**: pressure, level, temperature, flow, humidity, weight. It turns the current into the sender's own value and warns when that goes too low or too high. It sends by LoRa to a [receiver](https://github.com/boodskap/lora-receiver) or to a LoRaWAN gateway, and the receiver can pass the readings on to [Boodskap](https://boodskap.io), an IoT platform.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and its arithmetic is tested on a computer, but nothing has been printed, wired or run on a real board yet. Have someone qualified check the design, the wiring and the fitting before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
 
 **Who it is for:** water and wastewater works, food and drink plants, textile mills, chemical stores, cold stores, farms, building services and small factories. It suits any place that already has 4-20 mA senders, or needs one where there is no power and no cable.
 
