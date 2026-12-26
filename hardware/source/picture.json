@@ -1,0 +1,43 @@
+{
+ "model": "model.json", "out": "out",
+ "looks": {"tray": "teal", "shelf": "blue", "panel": "solar_panel", "battery": "lipo", "radio": "pcb_black", "lora": "pcb_black", "board": "pcb", "terminal": "green", "*_plug": "cream", "heat_switch": "cream", "gland": "dark", "cable": "black", "pole": "steel"},
+ "cutaway": {
+  "cut": ["base", "hood", "tray", "shade", "spacers", "wire_sleeve", "shelf", "panel", "gland"],
+  "plane": {"axis": "y", "at": 0, "remove": "-"},
+  "view": [0.45, -1, 0.28],
+  "labels": {
+   "panel": ["Solar panel", "charges the battery", "r"],
+   "hood": ["Printed hood", "sheds rain", "l"],
+   "terminal": ["Screw terminal", "takes the loop's wires", "l"],
+   "board": ["Circuit board", "15 V and the 100 Ω", "l"],
+   "lora": ["XIAO + LoRa radio", "sends the value", "r"],
+   "battery": ["LiPo battery", "under the tray", "r"],
+   "shelf": ["Shelf", "on a pole or a wall", "r"],
+   "gland": ["Cable gland", "holds the cable", "l"],
+   "cable": ["Cable", "to a junction box", "l"],
+   "pole": ["Pole", "two cable ties", "r"]
+  }
+ },
+ "exploded": {
+  "hide": ["pole"],
+  "view": [0.6, -1, 0.5],
+  "rows": ["panel", "shade", ["spacers", "wire_sleeve"], "hood", ["radio", "lora"], ["battery_plug", "solar_plug", "heat_plug", "terminal"], "board", "tray", ["battery", "heat_switch"], "base", "shelf", "gland", "cable"],
+  "labels": {
+   "panel": ["Solar panel", "5 V, 60 mA, 68 × 37 mm"],
+   "shade": ["Sunshade", "printed"],
+   "spacers": ["Spacers, wire sleeve", "printed, air gap for cooling"],
+   "hood": ["Hood", "printed"],
+   "radio": ["XIAO nRF52840", "runs the program", "r"],
+   "lora": ["LoRa radio", "Wio-SX1262, same kit", "l"],
+   "terminal": ["Screw terminal", "4 ways, 3.5 mm apart", "l"],
+   "board": ["Circuit board", "hardware/pcb", "r"],
+   "tray": ["Tray", "printed"],
+   "battery": ["LiPo battery", "500 mAh, protected"],
+   "heat_switch": ["Heat switch", "KSD9700, 40 °C, N/C"],
+   "base": ["Base", "printed"],
+   "shelf": ["Shelf", "printed"],
+   "gland": ["Cable gland", "PG9, with its nut"],
+   "cable": ["Cable tail", "4 cores, 1 m"]
+  }
+ }
+}
